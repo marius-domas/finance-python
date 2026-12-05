@@ -1,0 +1,20 @@
+"""LeetCode 412 : Fizz Buzz (https://leetcode.com/problems/fizz-buzz/).
+
+Idée : pour chaque nombre de 1 à n, on teste d'abord « divisible par 3 et 5 »,
+puis par 3, puis par 5 (l'ordre des tests compte).
+"""
+
+
+class Solution:
+    def fizzBuzz(self, n: int) -> list[str]:
+        answer = []
+        for i in range(1, n + 1):
+            if i % 3 == 0 and i % 5 == 0:
+                answer.append("FizzBuzz")
+            elif i % 3 == 0:
+                answer.append("Fizz")
+            elif i % 5 == 0:
+                answer.append("Buzz")
+            else:
+                answer.append(str(i))
+        return answer

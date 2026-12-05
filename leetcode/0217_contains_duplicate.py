@@ -1,4 +1,4 @@
-"""LeetCode 217 : Contains Duplicate.
+"""LeetCode 217 : Contains Duplicate (https://leetcode.com/problems/contains-duplicate/).
 
 Idée : on parcourt la liste en gardant dans un dictionnaire les nombres déjà vus.
 Si un nombre est déjà dans le dictionnaire, il y a un doublon.

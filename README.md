@@ -9,7 +9,7 @@ Je suis étudiant en pré-master à l'EDHEC et j'apprends Python pas à pas en v
 | Dossier | Contenu | État |
 |---|---|---|
 | `projet0_interets_composes/` | Intérêts composés et simulation de lancers de pièce | Terminé |
-| `leetcode/` | Exercices LeetCode que je sais expliquer | En cours (217) |
+| `leetcode/` | Exercices LeetCode résolus (1, 9, 217, 242, 412, 1295, 1470, 1480) | En cours |
 
 ## Projets prévus
 
