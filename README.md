@@ -9,11 +9,12 @@ Je suis étudiant en pré-master à l'EDHEC et j'apprends Python pas à pas en v
 | Dossier | Contenu | État |
 |---|---|---|
 | `projet0_interets_composes/` | Intérêts composés et simulation de lancers de pièce | Terminé |
+| `projet1_options/` | Profit d'un call et d'un put à l'échéance (prochaine étape : les graphiques) | En cours |
 | `leetcode/` | Exercices LeetCode résolus (1, 9, 217, 242, 412, 1295, 1470, 1480) | En cours |
 
 ## Projets prévus
 
-1. Payoffs d'options (call, put, straddle) avec numpy et matplotlib
+1. Graphiques des payoffs d'options (call, put, straddle) avec numpy et matplotlib
 2. Rendements et volatilité d'actions avec Yahoo Finance et pandas
 3. Bêta d'une action contre son indice
 4. Pricer Black-Scholes, puis Monte Carlo
