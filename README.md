@@ -9,7 +9,7 @@ Je suis étudiant en pré-master à l'EDHEC et j'apprends Python pas à pas en v
 | Dossier | Contenu | État |
 |---|---|---|
 | `projet0_interets_composes/` | Intérêts composés et simulation de lancers de pièce | Terminé |
-| `projet1_options/` | Profit d'un call et d'un put à l'échéance, et graphique des 4 positions (acheteur et vendeur) | Graphique fait, straddle à venir |
+| `projet1_options/` | Profit d'un call et d'un put à l'échéance, et graphique des 4 positions (acheteur et vendeur) | Graphique des 4 positions et du straddle fait |
 | `leetcode/` | Exercices LeetCode résolus (1, 9, 217, 242, 412, 1295, 1470, 1480, 1512, 1929) | En cours |
 
 ## Projets prévus
