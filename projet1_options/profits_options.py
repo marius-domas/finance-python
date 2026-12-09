@@ -7,7 +7,8 @@ avec S le prix du sous-jacent à l'échéance et K le prix d'exercice (strike).
 
 Le fichier graphique_payoffs.py trace le profit des 4 positions (acheteur et vendeur de call et de put).
 Straddle = call + put de même strike (somme des deux profits).
-Étape suivante : numpy à la place des boucles, puis les spreads.
+Bull call spread = call acheté (strike 100) + call vendu (strike 110) : perte max 5, gain max 5.
+Strangle = put acheté (strike 90) + call acheté (strike 110) : perte max 6 entre 90 et 110.
 """
 
 
@@ -53,6 +54,18 @@ def somme(gain1, gain2):
     return total
 
 
+def profit_bull_spread(S):
+    """Call acheté (K = 100, prime 10) moins le profit d'un call de K = 110 (prime 5), qu'on vend."""
+    gain = profit_call(S, 100, 10) - profit_call(S, 110, 5)
+    return gain
+
+
+def profit_strangle(S):
+    """Put acheté (K = 90, prime 3) et call acheté (K = 110, prime 3)."""
+    gain = profit_call(S, 110, 3) + profit_put(S, 90, 3)
+    return gain
+
+
 if __name__ == "__main__":
     print(profit_call(120, 100, 10))   # 10
     print(profit_call(90, 100, 10))    # -10
@@ -62,3 +75,9 @@ if __name__ == "__main__":
     print(profits_put([80, 90, 100, 110, 120, 130], 100, 10))   # [10, 0, -10, -10, -10, -10]
     print(oppose([10, 0, -10]))                                  # [-10, 0, 10]
     print(somme([1, 2, 3], [10, 20, 30]))                        # [11, 22, 33]
+    print(profit_bull_spread(90))    # -5
+    print(profit_bull_spread(105))   # 0
+    print(profit_bull_spread(130))   # 5
+    print(profit_strangle(80))       # 4
+    print(profit_strangle(100))      # -6
+    print(profit_strangle(120))      # 4
