@@ -9,6 +9,8 @@ Le fichier graphique_payoffs.py trace le profit des 4 positions (acheteur et ven
 Straddle = call + put de même strike (somme des deux profits).
 Bull call spread = call acheté (strike 100) + call vendu (strike 110) : perte max 5, gain max 5.
 Strangle = put acheté (strike 90) + call acheté (strike 110) : perte max 6 entre 90 et 110.
+Bear put spread = put acheté (strike 110) + put vendu (strike 100) : perte max 4, gain max 6.
+Butterfly = call acheté (strike 90) + 2 calls vendus (strike 100) + call acheté (strike 110) : perte max 3, gain max 7 à S = 100.
 """
 
 
@@ -66,6 +68,18 @@ def profit_strangle(S):
     return gain
 
 
+def profit_bear_spread(S):
+    """Put acheté (K = 110, prime 8) moins le profit d'un put de K = 100 (prime 4), qu'on vend."""
+    gain = profit_put(S, 110, 8) - profit_put(S, 100, 4)
+    return gain
+
+
+def profit_butterfly(S):
+    """Call acheté (K = 90, prime 14), 2 calls vendus (K = 100, prime 7), call acheté (K = 110, prime 3)."""
+    gain = profit_call(S, 90, 14) - 2*profit_call(S, 100, 7) + profit_call(S, 110, 3)
+    return gain
+
+
 if __name__ == "__main__":
     print(profit_call(120, 100, 10))   # 10
     print(profit_call(90, 100, 10))    # -10
@@ -81,3 +95,10 @@ if __name__ == "__main__":
     print(profit_strangle(80))       # 4
     print(profit_strangle(100))      # -6
     print(profit_strangle(120))      # 4
+    print(profit_bear_spread(90))    # 6
+    print(profit_bear_spread(105))   # 1
+    print(profit_bear_spread(120))   # -4
+    print(profit_butterfly(85))      # -3
+    print(profit_butterfly(100))     # 7
+    print(profit_butterfly(105))     # 2
+    print(profit_butterfly(120))     # -3
