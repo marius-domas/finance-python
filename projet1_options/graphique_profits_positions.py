@@ -29,4 +29,5 @@ plt.axhline(0, color="black")  # axe des profits = 0
 plt.xlabel("Prix à l'échéance S_T")
 plt.ylabel("Profit")
 plt.legend()
+plt.savefig("profits_positions.png")  # image affichée dans le README
 plt.show()
