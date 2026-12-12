@@ -5,7 +5,7 @@ Le profit d'une option, c'est son payoff moins la prime payée pour l'acheter.
 - put  : payoff = max(K - S, 0)
 avec S le prix du sous-jacent à l'échéance et K le prix d'exercice (strike).
 
-Le fichier graphique_payoffs.py trace le profit des 4 positions (acheteur et vendeur de call et de put).
+Le fichier graphique_profits_positions.py trace le profit des 4 positions (acheteur et vendeur de call et de put).
 Straddle = call + put de même strike (somme des deux profits).
 Bull call spread = call acheté (strike 100) + call vendu (strike 110) : perte max 5, gain max 5.
 Strangle = put acheté (strike 90) + call acheté (strike 110) : perte max 6 entre 90 et 110.
