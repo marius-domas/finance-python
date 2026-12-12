@@ -20,10 +20,9 @@ Bull call spread (100/110), bear put spread (110/100), strangle (90/110) et butt
 
 ## Projets prévus
 
-1. Graphiques des payoffs d'options (call, put, straddle) avec numpy et matplotlib
-2. Rendements et volatilité d'actions avec Yahoo Finance et pandas
-3. Bêta d'une action contre son indice
-4. Pricer Black-Scholes, puis Monte Carlo
+- Projet 2 : rendements et volatilité d'actions avec Yahoo Finance et pandas
+- Projet 3 : bêta d'une action contre son indice
+- Projet 4 : pricer Black-Scholes, puis Monte Carlo
 
 ## Lancer un projet
 
