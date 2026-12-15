@@ -10,6 +10,7 @@ Je suis étudiant en pré-master à l'EDHEC et j'apprends Python pas à pas en v
 |---|---|---|
 | `projet0_interets_composes/` | Intérêts composés et simulation de lancers de pièce | Terminé |
 | `projet1_options/` | `profits_options.py` : profit d'un call et d'un put à l'échéance, puis des stratégies (straddle, bull et bear spread, strangle, butterfly). `graphique_profits_positions.py` : profit des 4 positions (acheteur et vendeur) et du straddle. `profit_straddle_numpy.py` : straddle avec numpy. `graphique_strategies.py` : profit des 4 stratégies | Terminé |
+| `projet2_volatilite/` | `volatilite.py` : rendements à partir d'une liste de prix, puis volatilité historique journalière (écart-type, division par n − 1) et annualisée (× √252) | En cours |
 | `leetcode/` | Exercices LeetCode résolus (1, 9, 217, 242, 412, 1295, 1470, 1480, 1512, 1929) | En cours |
 
 ## Projet 1 : options (payoff, profit, stratégies)
@@ -30,7 +31,7 @@ Bull call spread (100/110), bear put spread (110/100), strangle (90/110) et butt
 
 ## Projets prévus
 
-- Projet 2 : rendements et volatilité d'actions avec Yahoo Finance et pandas
+- Projet 2 (suite) : appliquer le calcul de volatilité à de vraies données Yahoo Finance avec pandas
 - Projet 3 : bêta d'une action contre son indice
 - Projet 4 : pricer Black-Scholes, puis Monte Carlo
 
