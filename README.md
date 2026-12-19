@@ -10,7 +10,7 @@ Je suis étudiant en pré-master à l'EDHEC et j'apprends Python pas à pas en v
 |---|---|---|
 | `projet0_interets_composes/` | Intérêts composés et simulation de lancers de pièce | Terminé |
 | `projet1_options/` | `profits_options.py` : profit d'un call et d'un put à l'échéance, puis des stratégies (straddle, bull et bear spread, strangle, butterfly). `graphique_profits_positions.py` : profit des 4 positions (acheteur et vendeur) et du straddle. `profit_straddle_numpy.py` : straddle avec numpy. `graphique_strategies.py` : profit des 4 stratégies | Terminé |
-| `projet2_volatilite/` | `volatilite.py` : rendements à partir d'une liste de prix, puis volatilité historique journalière (écart-type, division par n − 1) et annualisée (× √252) | En cours |
+| `projet2_volatilite/` | `volatilite.py` : rendements à partir d'une liste de prix, puis volatilité historique journalière (écart-type, division par n − 1) et annualisée (× √252) ; `volatilite_numpy.py` : le même calcul avec numpy sans boucle, jours de baisse, valeur d'un placement (cumprod) et simulation d'une année de rendements | En cours |
 | `leetcode/` | Exercices LeetCode résolus (1, 9, 217, 242, 412, 1295, 1470, 1480, 1512, 1929) | En cours |
 
 ## Projet 1 : options (payoff, profit, stratégies)
